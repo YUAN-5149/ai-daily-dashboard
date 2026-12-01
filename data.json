@@ -1,176 +1,184 @@
 {
-  "lastUpdated": "2026-11-30 12:25（台灣時間）",
+  "lastUpdated": "2026-12-01 20:00（台灣時間）",
   "news": [
     {
-      "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "source": "Reuters",
-      "date": "2026-11-30",
-      "summary": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say ",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
-      "titleZh": "獨家報導：消息人士透露，美國晶片管制與對蒸餾技術的打擊威脅到中國 AI 型號的開發",
-      "summaryZh": "獨家報導：消息人士透露，美國晶片管制與對蒸餾技術的打擊威脅到中國 AI 型號的開發"
+      "title": "Anthropic pauses frontier model releases, seeks AI regulation",
+      "source": "Computerworld",
+      "date": "2026-12-01",
+      "summary": "Anthropic pauses frontier model releases, seeks AI regulation Computerworld",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5",
+      "titleZh": "Anthropic 暫停尖端模型發布，尋求 AI 監管",
+      "summaryZh": "Anthropic 暫停推出尖端模型，尋求 AI 監管 Computerworld"
     },
     {
-      "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
-      "source": "shattered.io",
-      "date": "2026-11-30",
-      "summary": "DeepMind Credits Self-Improving AI for 4 Gemini Releases shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
-      "titleZh": "DeepMind 將 4 次 Gemini 版本發布歸功於自我改進的 AI",
-      "summaryZh": "DeepMind 將功勞歸於自我強化型 AI，並推出 4 款 Gemini 遊戲 shattered.io"
-    },
-    {
-      "title": "US Chip Curbs and Distillation Blocks Slow AI Labs",
+      "title": "Anthropic Delays Next AI Model 6 Weeks for Safety",
       "source": "CASRAI",
-      "date": "2026-11-30",
-      "summary": "US Chip Curbs and Distillation Blocks Slow AI Labs CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWMyM01JaVBVVFRRWjlEeGhoc0t5WklBRDdTNkc0MklkbWt3TmRyMWEwMm5tQXJpZGZrbm1pb0dXbzYzcWpDZXBaUVBhajNMUFU2QUloaVZnRmhaWVVJX0VpUEZMYXU1c3RYdWlmSEdjTlpRdzdWTzBuaV9Db2ZUV2U3YVd0dXIwXzZkRXg5bjhZNmw4YlVGRUxB?oc=5",
-      "titleZh": "美國晶片管制與蒸餾設備限制阻礙 AI 實驗室發展",
-      "summaryZh": "美國晶片限制與蒸餾阻礙減緩 AI Labs CASRAI"
+      "date": "2026-12-01",
+      "summary": "Anthropic Delays Next AI Model 6 Weeks for Safety CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWndHdDd0VFk3M2JXUG5Lb2t5Wi1EWkRjZG54RTV3dmEtWDVpdC15bmZsMXRWMUhVd2VUUlNtUXk3N0YxNzhxVnl1LVFkMVFKbmtBM2daTHYtRzR3YWFuQTRnaXNOc1E5clFocVVPUGNmSF9pd0dEVklqZ0wyNVdpVFBQYXBKZFo4SXJBeFZKN2VpS0R2aGE1MXVB?oc=5",
+      "titleZh": "Anthropic 為安全起見，將下一款 AI 車型延後 6 週上市",
+      "summaryZh": "Anthropic 因安全 CASRAI 原因，將下一款 AI 機型延後 6 週"
     },
     {
-      "title": "Chinese AI model delays: reported risks for GLM-5.5 and Kimi K4",
-      "source": "NeoTeo",
-      "date": "2026-11-30",
-      "summary": "Chinese AI model delays: reported risks for GLM-5.5 and Kimi K4 NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG1kUEdueGlWNG5lOS1uQXlQYXhieE1EUmFHSjdOLUhJRXVXaDZKQ0lrdXpXaFBTQ0NtQXZna0VEcUM3SlhxNEhvU3lhSk11R0ZFXy1RaWNTTGNGZm1Uc2FFcGxlY0ZTX3pLb2o3RmwzSUN4bUxhb3N4YjN4M3lCS1RGTXo5WFhQeVh6WEVCSUw?oc=5",
-      "titleZh": "中國 AI 模型延遲：GLM-5.5 和 Kimi K4 的報告風險",
-      "summaryZh": "中國 AI 機型延遲：GLM-5.5 和 Kimi K4 NeoTeo 的風險報告"
+      "title": "Anthropic delays AI model release to January 2027 for safety improvements",
+      "source": "Crypto Briefing",
+      "date": "2026-12-01",
+      "summary": "Anthropic delays AI model release to January 2027 for safety improvements Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNi1OSlZST3lGOWFCMldIRjVPYnJRdUlYc0pidXVsVVd6cjRjLUFzcDlUT2dMeThSMVlmbENXcWx6UWRyYUwzV1pTNXhEUkZLRmhkZ0pkOE13YkZTblM5OTlMM2ZtZWt0eU96OHFxVjViNUNVbmxXMTFDMmRfRktBaWluMW1MNkdaQjZCdTdkUDZxZWtEQ2RyQi1NQTAyVE1vNjhr?oc=5",
+      "titleZh": "Anthropic 將 AI 車款的上市時間延至 2027 年 1 月，以進行安全改進",
+      "summaryZh": "Anthropic 將 AI 車款的上市時間延後至 2027 年 1 月，以進行安全改進 Crypto Briefing"
+    },
+    {
+      "title": "Ridge Security vs NodeZero: autonomous pentest platforms",
+      "source": "OrcaRouter",
+      "date": "2026-12-01",
+      "summary": "Ridge Security vs NodeZero: autonomous pentest platforms OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FUHBEc3VKVUZjN3dPREdUY1owM3RtR0JsYzA0aXV0R1RkaFdEQzZmczZ6bkx2MjZ0Qk1VRHljNVV3bjVPaWJOU0VvUUV2WlFQNV8tZjg4Njl6MWpuVkVwNXAtYUFYdDNq?oc=5",
+      "titleZh": "Ridge Security 與 NodeZero：自主滲透測試平台",
+      "summaryZh": "Ridge Security 與 NodeZero：自動化滲透測試平台 OrcaRouter"
     },
     {
       "title": "AI Act",
       "source": "Shaping Europe’s digital future",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "summary": "AI Act Shaping Europe’s digital future",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3Um0wTW9MYVN3ZnEwZU1sMWxDTnNHYjM4cjg0OGhWa2k5N3Ywb3VfU2pVdEhlR0NqUVdwYUw5Zm82WFNUaGhGZ0o2anZxN2p5MFBiRURiQlJEMkNpLXZ3UEtUbjMzTDJoYzVtRjF1UWNpcVZnQnVUVnhCb1Jwdw?oc=5",
       "titleZh": "AI 法案",
       "summaryZh": "AI 法案塑造歐洲的數位未來"
     },
     {
-      "title": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases next steps on mandatory safety standards and oversight",
-      "source": "California State Portal | CA.gov",
-      "date": "2026-11-30",
-      "summary": "Governor Newsom’s nation-leading AI safety framework is getting even stronger as California releases",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSTExb21JRlBpZTFvNUlRZFhncGQzNzdSYUR5WWdpSmFzbTlYMnp3M25qVGhjUk1nTXJJdThUMmVpMmpLVWdmZ296R2xxckVlYTJoRjY5ZHBRUXNybGxaN2xTWVA4X2FIZGh4cTB6NTlieHBMb3gwbGh6b2xLbHRmamJZcnlDZmxsRGgtcDB0dzJpRGRYdXVRVGhnSzN5Rlg1TU5FRjJFbTJtbTZMTFlpSXE5MjVOSkJhSXE3MHVaOTFtMFV1ZVNaT2hHSjg1ZlIzbF9hbDNlYkpFSDZVOTdnY0pVeXF1OTdRWFItdGdSTUJKTTVudjVRcGtCakxraFJxbWFWRGlqZi0tbjg4TnZmU0EzX0pZQTc1?oc=5",
-      "titleZh": "隨著加州公佈強制性安全標準和監督的後續步驟，紐森州長的 AI 安全架構正在變得更加強大，該架構在全國處於領先地位。",
-      "summaryZh": "隨著加州發布新規定，紐森州長的 AI 安全框架在全國領先的地位將更加鞏固。"
+      "title": "Nemotron 4 Super Release: 5× Throughput, Early 2027",
+      "source": "explainx.ai",
+      "date": "2026-12-01",
+      "summary": "Nemotron 4 Super Release: 5× Throughput, Early 2027 explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0RlTk9qQjNSYjFnVmtVcDNSVGh6OThieDZlYmVaVGF0azhCNkZXVXZBcnJFUXhzLVl2cnhqZzJRZklUS21UQkZERXFwUTdFVXBGY0p6VVZUTW5seFNNeUNsVmwwYmcxdnBZMDZhZ0M0VHRqbkdXZ1p0Y096REZIOEZOaV9uci1OWUlnVkFrd0piUHRvYlpZ?oc=5",
+      "titleZh": "Nemotron 4 Super 版本：5 倍的處理能力，2027 年初推出",
+      "summaryZh": "Nemotron 4 Super 版本：5 倍的處理能力，2027 年初推出 explainx.AI"
     }
   ],
   "video": [
     {
-      "title": "Best AI Video Generators 2026: Prices, Limits & Uses",
-      "source": "Kingy AI",
-      "date": "2026-11-30",
-      "summary": "Best AI Video Generators 2026: Prices, Limits & Uses Kingy AI",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81TVRYcXRWRlQ5ZnBNNHJOZmMtMDkzTEx1alpub3ZaSVljQkdxWHc4R2VzM0t3aWtwNTM5R2FSVEJBcWhKQTF2YmU1UWNBc1pPdDhoM05ZS2RxWjk4eGJOcQ?oc=5",
-      "titleZh": "2026 年最佳 AI 影片產生器：價格、限制與用途",
-      "summaryZh": "2026 年最佳 AI 影片產生器：價格、限制與用途 Kingy AI"
+      "title": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in",
+      "source": "South China Morning Post",
+      "date": "2026-12-01",
+      "summary": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREU5Uy13amRETlFkbElCYXdDRktLTHl0UHRhOUVUUlhyWWhOaEFWVkt2S0wxNE1YaTdGSHZMYTBNcUtMN0EzbFU2RnZ6d0VOd1czMWtmSzRpMDY3R1hFdVA1c1lkU0lFSlhEOXlhekdTVFp3dEZoUk1LTmUxc19GM3lCUGhVX1Z6aW1XVzBqSW5vc1AzVFhsQldYZGJpMnNzdmhkcFlvUERqSWp6LUV2N2ZveTVuS2ZSbkVFRS0wN3Zmdw?oc=5",
+      "titleZh": "字節跳動的 CapCut AI 影片工具以 ChatGPT 外掛程式的身份贏得一席之地",
+      "summaryZh": "字節跳動的 CapCut AI 影片工具以 ChatGPT 外掛程式的身份入選《南華早報》"
     },
     {
       "title": "Best AI Video Generators: 5 Tested, No Single Winner [2026]",
       "source": "shattered.io",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "summary": "Best AI Video Generators: 5 Tested, No Single Winner [2026] shattered.io",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWdWdjNuSDJwRW55Z1RvUTlNRS0tUzFQZ0xVekg0ZzBYS09MTVRueXNhVDFZV0QxOWlQdG9EbW9UWWFIQXA4S0EyTDJqck5HTlRfNkZVa1RGUTd2dWR3cm9CNGZvV1h6QzFOQjJxY0VMMlpqalNzRXRMWW52bUdlalBqUTllYm9O?oc=5",
-      "titleZh": "最佳 AI 影片產生器：測試 5 款，沒有絕對的贏家 [2026]",
-      "summaryZh": "最佳 AI 影片產生器：測試 5 款，沒有絕對贏家 [2026] shattered.io"
+      "titleZh": "最佳 AI 影片產生器：已測試 5 款，沒有一款脫穎而出 [2026]",
+      "summaryZh": "最佳 AI 影片產生器：測試 5 款，無絕對贏家 [2026] shattered.io"
     },
     {
-      "title": "CapCut vs VivaCut",
-      "source": "Alphr",
-      "date": "2026-11-30",
-      "summary": "CapCut vs VivaCut Alphr",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZVE1RNDZ1X0h6SENfRml6Q29Xd205Z1NQSXVseUozTWFQYkl5RjQ3WUI5ZHdxMWJDNkVTYi1KSzgwR0NXazB2OHpMRk1vTU1mMWc?oc=5",
-      "titleZh": "CapCut 與 VivaCut 比較",
-      "summaryZh": "CapCut 與 VivaCut Alphr 比較"
+      "title": "8 Higgsfield Alternatives for Video Ads: Cheaper & Free Options",
+      "source": "RESIDENT™ | A Luxury Lifestyle Magazine",
+      "date": "2026-12-01",
+      "summary": "8 Higgsfield Alternatives for Video Ads: Cheaper & Free Options RESIDENT™ | A Luxury Lifestyle Magaz",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNExMWi1TWmRVZFh2YWF6dVRkS29pSHVxYXhNSGFCd09Mek5WWHRmMU8tbk1mY3BCd21pWEdQX3BHMGd6UWZNRFUtODEzeGNJOC12RmF2Zm0zNWpQU1NybTJkYURDZEdueEZOYXVjOEo0eTZ3RjMyNkZ4UEc5dDlLNXFwWnFXZWFrS09NNUMyV0w3VmVKNzFKYkdWdFBCWWZvVmRiYlRUN0NYRlpQRjhaMXBYczZCWExldk16eEVzcFpVTEE?oc=5",
+      "titleZh": "8 種影片廣告的 Higgsfield 替代方案：更便宜與免費的選項",
+      "summaryZh": "8 種可替代 Higgsfield 的影片廣告平台：更便宜與免費的選項 RESIDENT™ | 奢華生活風格雜誌"
     },
     {
-      "title": "How to Add a Background Photo in Capcut",
-      "source": "Alphr",
-      "date": "2026-11-30",
-      "summary": "How to Add a Background Photo in Capcut Alphr",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aTTVqamlRR1VqYzhyVkhxdnhXMklJdk1wZ2VBX3lsZlFZYkJRTEVPVkthMVhaczFGNDU4LU1oLWZWYzZNTHZsOHZwZE9wM21mbjh0YllYNA?oc=5",
-      "titleZh": "如何在 CapCut 中新增背景相片",
-      "summaryZh": "如何在 CapCut Alphr 中新增背景相片"
+      "title": "From FaceU to CapCut to AI Video: The Team Behind ByteDance’s Imaging Apps Bets on Flova",
+      "source": "TradingView",
+      "date": "2026-12-01",
+      "summary": "From FaceU to CapCut to AI Video: The Team Behind ByteDance’s Imaging Apps Bets on Flova TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjNCZ2E2SmZzY0JNSHpJLWZ1bDhheHJ0ejk3V0EwenFJemMxaXVaSEZVdUhnMXkySlBrOC1Lc1hiTVotNWk2UEQxb0FJd1pkcmNoUzBDSlFWTTF5M19yUmFfN054bDlkYUlFaGZUeGgzZVlZX2Jnbng2X2ZNXzRlbjNuTmt6TFNNd3Q0d0w5SEtNMVNteXRzd0o0UWh2ZjQzREtXU09zWXZINHlkWUVrZzBVV0VIeDJqTnZGMzBfWllGWXo4TFM4V3RtR0RmQy14OXRGLVY5bFA?oc=5",
+      "titleZh": "從 FaceU 到 CapCut 再到 AI 影片：字節跳動影像應用程式背後的團隊押寶 Flova",
+      "summaryZh": "從 FaceU 到 CapCut 再到 AI 影片：字節跳動影像應用程式背後的團隊押注 Flova TradingView"
     },
     {
-      "title": "How To Use the Slow Motion Animation Effect in CapCut",
-      "source": "Alphr",
-      "date": "2026-11-30",
-      "summary": "How To Use the Slow Motion Animation Effect in CapCut Alphr",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fVmdCTlo5MmhsZXZiYW5DQkpHS3NsS2hVNE1iUjlGQk1fSkVNaUVuOHRqbjZBcDc2X3EzN1JaSUVPOXVIdThOM3JXSU5rZk1IT2xZa05DWG9YOU9z?oc=5",
-      "titleZh": "如何在 CapCut 中使用慢動作動畫效果",
-      "summaryZh": "如何在 CapCut 中使用慢動作動畫效果 Alphr"
+      "title": "10 AI Video Prompt Templates for Better Results in 2026",
+      "source": "eWeek",
+      "date": "2026-12-01",
+      "summary": "10 AI Video Prompt Templates for Better Results in 2026 eWeek",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBdXJhbFFncl9kMThucldlQzdDOFBrbm9lbUFVSmNxT1FVNnMya0l3REZSZXI1dm1JUFN6QkF5cUVZR3pvM3JDVjlVMXhYVUU4X0IwUXZxSWlWNXFQQVF2TTN4REQ1TkNZY0E?oc=5",
+      "titleZh": "10 個 AI 影片提示範本，助您在 2026 年取得更佳成果",
+      "summaryZh": "10 個 AI 影片提示範本，助您在 2026 年 eWeek 中取得更佳成果"
     },
     {
-      "title": "How To Remove the Background in CapCut",
+      "title": "How to Use the CapCut Age Filter",
       "source": "Alphr",
-      "date": "2026-11-30",
-      "summary": "How To Remove the Background in CapCut Alphr",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WV254aVM0YzRJc2Zld2E2S1FmRHY1T0NNelB4OGJNSXdaaEFSdmFXNHVCenlWX191cWxKU0hlQXRHUENVenMzM3luSVN5c1M5aGRzYWJzbjdCNk0?oc=5",
-      "titleZh": "如何在 CapCut 中移除背景",
-      "summaryZh": "如何在 CapCut Alphr 中移除背景"
+      "date": "2026-12-01",
+      "summary": "How to Use the CapCut Age Filter Alphr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmSk0tblAybkJlNjRLZ0E5Mm9RcTVYUFlIZE1aVG4zSmdJRnZZX0pzUFFWakpCNnFFelJUcFBGaWJaSVhLY2M3YVFhNUxJb2hJZ3ZLUzYwOEtuTjZaNzhvcA?oc=5",
+      "titleZh": "如何使用 CapCut 年齡篩選條件",
+      "summaryZh": "如何使用 CapCut 年齡篩選器 Alphr"
     }
   ],
   "slides": [
     {
-      "title": "Best AI Presentation Generators in 2026: Tested on PDFs, Reports and Spreadsheets",
-      "source": "Alphr",
-      "date": "2026-11-30",
-      "summary": "Best AI Presentation Generators in 2026: Tested on PDFs, Reports and Spreadsheets Alphr",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE51TVQtMUJJS2xwSEtJYlNYRXREdWRBYU1LQkhHc1ViSW44eVlBRTZEeEMxc2dnS0llM2RHOVpKVUJvREdzbk44UWt5NnVmNW5tWTJ1cFk4Wl8xUWMxVldXdWIxbUdCZm43eTVEVlZGMTA0a2lWZnVTcjlNWjFEenNCWFk5cHF0ZlZTLUZ5Nk5jbTVPa1E2c0R4MC15NWhaWU9Caw?oc=5",
-      "titleZh": "2026 年最佳 AI 簡報產生器：已針對 PDF、報告與試算表進行測試",
-      "summaryZh": "2026 年最佳 AI 簡報產生器：已針對 PDF、報告與試算表進行測試 Alphr"
+      "title": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot",
+      "source": "theoptimist.news",
+      "date": "2026-12-01",
+      "summary": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot theoptimist.news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2t4czhydzJlem9ZT1RhVURfWk5fT3RTN1gxOWY0RWtjUE1RRE5zeTlvWC14VEJBaVBnU2M5UXotZVEyWGxKODFpQ21CUXJsUnJBdnBaajVhamFFS3cyMjJYZVlqU1Joa043MXlHTktMTzExY19LcGdDb01haVE0cU1B?oc=5",
+      "titleZh": "AWS Quick Docs、Sheets 與 Slides 競爭對手 Microsoft 365 Copilot",
+      "summaryZh": "AWS 快速文件、試算表與投影片競爭對手 Microsoft 365 Copilot theoptimist.news"
     },
     {
-      "title": "Best AI Presentation Makers in 2026: 10 Tools Compared, Including the One You Might Already Own",
-      "source": "Memeburn",
-      "date": "2026-11-30",
-      "summary": "Best AI Presentation Makers in 2026: 10 Tools Compared, Including the One You Might Already Own Meme",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYVkx0SERxNlZWOHNET3g1dW1TcTdXRTVLRHM4cE5uaUhrMmtfSzEzMk40ZXpSRmg0RWtZYkxkZ0h3YkRaY0FmenBLeTh5QnYxMExzQkVPamtQR3c1d2c?oc=5",
-      "titleZh": "2026 年最佳 AI 簡報製作工具：比較 10 款工具，包括您可能已經擁有的工具",
-      "summaryZh": "2026 年最佳 AI 簡報製作工具：比較 10 款工具，包括您可能已經擁有的工具梗圖"
-    },
-    {
-      "title": "Copilot’s agentic capabilities in Word, Excel, and PowerPoint are generally available",
+      "title": "Introducing a new design for Microsoft 365 Copilot",
       "source": "Microsoft",
-      "date": "2026-11-30",
-      "summary": "Copilot’s agentic capabilities in Word, Excel, and PowerPoint are generally available Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY2pBT0F5X0h2UmtVTWhtaFc3TFFZbU1ObFAxdmN0TGhkQmYxMTVWYlRaY2NfdEdwbUpqNFF5Y1RzMDFKNlM3b1FzZWFrel9CNkZoek5CUjdqMTJSQkpsVVQ5U08zV2tnVU44eUFzNGZVRXdMcWlwYnJCWGJqdVJUdVJ0MDdid3dtZjBpN21xbWdsSzRhWm9fQV9ieW1GSENYS2gwX2tUR05vR3oxampRY21FUlcyelFrbzQ2VVBudXdHM1dHa2N2NDY4YUgzNWptdlZRRHBn?oc=5",
-      "titleZh": "Copilot 在 Word、Excel 和 PowerPoint 中的代理功能現已全面推出",
-      "summaryZh": "Copilot 在 Word、Excel 和 PowerPoint 中的代理程式功能已正式推出 Microsoft"
+      "date": "2026-12-01",
+      "summary": "Introducing a new design for Microsoft 365 Copilot Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWFDMS1yTGNvLUFhdzE5QVNGTzFxa25hNGxQc3JkSXNwNnJRWkNwZ0xneEctRm5QTVJSeFdhZklzTXR3TkJXbVBOcU1ZQ2h6WWdCRXdTSXdfU19GOE5wOEZGY0JVOHR3V1NEWlFBZnV1Q2E4M1hDVkQxekljMk85T2RVWVJJaTl5WjkwcDFPLXZHd0RzTnh2OXBUZ3BJanV6NHQ3eTNYQ25HSlE?oc=5",
+      "titleZh": "隆重推出 Microsoft 365 Copilot 的全新設計",
+      "summaryZh": "隆重推出 Microsoft 365 Copilot Microsoft 的全新設計"
     },
     {
       "title": "Copilot in PowerPoint (2026): Decks From a Prompt or File",
       "source": "explainx.ai",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "summary": "Copilot in PowerPoint (2026): Decks From a Prompt or File explainx.ai",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zcWhQOEd1a1ZvX2djUGtHRlgydTNHUHZ3LTY3RUlLMXpSVWR3aG9YamZIa2xYa2o0d1QteTItZlIzaGE2dW1lNU5IdF9BblZ6X1h5TlZoTW1DVmtSTzFXankwSTV0ZWttZEVxTWk4bUxEblhUOFE?oc=5",
       "titleZh": "Copilot in PowerPoint (2026)：從提示或檔案建立簡報",
       "summaryZh": "Copilot in PowerPoint (2026)：從提示或檔案建立簡報 explainx.AI"
     },
     {
-      "title": "Can’t wait for Microsoft’s AI-generated presentations? Canva has it now",
-      "source": "PCWorld",
-      "date": "2026-11-30",
-      "summary": "Can’t wait for Microsoft’s AI-generated presentations? Canva has it now PCWorld",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb1BqSndTQTFSZkNMTTZ2NWNibC0tWTM2ZGNCMHcyMUp4MnFmVUZFUkdOUHNPemlEQkRhczVvZFdDSjU0M3h5anE5bmg3NEo4MmlmR2F5Mk81STh1R1l1N3NhblQ3NlZqYlN5cl9pcUo4Y1lOczQ0MGFXZEV3UHJfVjZ0d3E3dE12RVg2Q0ZvUUdJdW9uNWVTaFJ6eEVhYnVDLVBYX1N3dnJuTG8?oc=5",
-      "titleZh": "迫不及待想看 Microsoft 的 AI 生成簡報了嗎？Canva 現在就有",
-      "summaryZh": "迫不及待想看 Microsoft 的 AI 生成簡報了嗎？Canva 現在就有了 PCWorld"
-    },
-    {
       "title": "I tested AI presentation tools across Google Slides, PowerPoint, and Claude Design; one clear winner generated professional decks",
       "source": "Android Police",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "summary": "I tested AI presentation tools across Google Slides, PowerPoint, and Claude Design; one clear winner",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdTdrSldaYWltYnhIOFl3TjdLOHY2allSSWtzX3hJZ3VwREpTN3RDa2pXNUpGMHRDaXJySlFLd01FVjNyYm5tcVZSX1JUaVBLZFRFRkR4Z3VNclg0ckZBd2FKQzVnWnhDMU1iS2dGSHN0YWVfN1Q3TWhJZVpPQnRjbW52NWFyTHpkZmRsS01rNWdFMFpIZ0k3MEo3UTZ0ZjByQU9PdjZaN0RPMjM3UlBNS3c2czg0Q3JT?oc=5",
       "titleZh": "我測試了 AI 簡報工具，包括 Google 投影片、PowerPoint 和 Claude Design；其中一個明顯的贏家製作出了專業的簡報。",
       "summaryZh": "我測試了 Google 投影片、PowerPoint 和 Claude Design 等 AI 簡報工具；其中有一個明顯的贏家"
+    },
+    {
+      "title": "New tech features for June-Sep 2026: Excel, Teams, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++",
+      "source": "ICAEW.com",
+      "date": "2026-12-01",
+      "summary": "New tech features for June-Sep 2026: Excel, Teams, Google Sheets, Chat GPT, M365, Power BI, Canva, Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUJOb19VVk9acWZXQndNNUpPZVZTRjdxZlo2VWoyREczMm9vTzZETEJwSHB3VHRZY2NnMDEtM2NQWm0xdEJKNTdIbVRSdnpBeVN1R19uVlhmOVNEVVZTb0dZVGY0OTU5QkQ3UVJBcEd0cFFBN3otc3paN3Ria0ZOTkFESzRBWVNrR29LLWxFcHZ4bE5UMm1sZEdNdDhXb0FVQUU4cm85WVR4RVJpcndUSTVXVWRZeUloTmFpdw?oc=5",
+      "titleZh": "2026 年 6 月至 9 月的新技術功能：Excel、Teams、Google 試算表、Chat GPT、M365、Power BI、Canva、Zoom ++",
+      "summaryZh": "2026 年 6 月至 9 月的新技術功能：Excel、Teams、Google 試算表、Chat GPT、M365、Power BI、Canva、Z"
+    },
+    {
+      "title": "Claude Design: Anthropic’s AI Design Tool Explained (Access, Pricing, Use Cases)",
+      "source": "Fello AI",
+      "date": "2026-12-01",
+      "summary": "Claude Design: Anthropic’s AI Design Tool Explained (Access, Pricing, Use Cases) Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc0tZNDF6a1pOV0dsbGxsUF9pNl9iNlBLd0NncTR4ZjVBYjNJLW9UZl9fRDBQdkJXR2dxclM5LTZHQjJFd3hkZnVhZFJCa096V0hBX1U4cw?oc=5",
+      "titleZh": "Claude 設計：Anthropic 的 AI 設計工具說明（存取、定價、使用案例）",
+      "summaryZh": "Claude 設計：Anthropic 的 AI 設計工具說明（存取、定價、使用案例）Fello AI"
     }
   ],
   "github": [
     {
-      "title": "#1 Marvisak/VIctory — ⭐ 14,433",
+      "title": "#1 libracoder/kiri — ⭐ 14,956",
+      "source": "Rust",
+      "date": "2026-11-02",
+      "summary": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+      "summaryZh": "適用於 macOS、Windows 和 Linux 的小型快速容器執行階段，提供免費的 Ngrok 替代方案",
+      "url": "https://github.com/libracoder/kiri"
+    },
+    {
+      "title": "#2 Marvisak/VIctory — ⭐ 14,658",
       "source": "Rust",
       "date": "2026-11-23",
       "summary": "An attempt at running GTA VI on PC",
@@ -178,23 +186,7 @@
       "url": "https://github.com/Marvisak/VIctory"
     },
     {
-      "title": "#2 libracoder/kiri — ⭐ 14,395",
-      "source": "Rust",
-      "date": "2026-11-02",
-      "summary": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-      "summaryZh": "適用於 macOS、Windows 和 Linux 的小型快速容器執行階段，並提供免費的 Ngrok 替代方案",
-      "url": "https://github.com/libracoder/kiri"
-    },
-    {
-      "title": "#3 Minireel/HGhub — ⭐ 12,415",
-      "source": "Rust",
-      "date": "2026-11-03",
-      "summary": "Plug-in media player",
-      "summaryZh": "外掛程式媒體播放器",
-      "url": "https://github.com/Minireel/HGhub"
-    },
-    {
-      "title": "#4 janestreet/agent_skills — ⭐ 12,319",
+      "title": "#3 janestreet/agent_skills — ⭐ 13,132",
       "source": "—",
       "date": "2026-11-03",
       "summary": "Agent skills",
@@ -202,64 +194,72 @@
       "url": "https://github.com/janestreet/agent_skills"
     },
     {
-      "title": "#5 erkamyaman/rust-anything — ⭐ 11,643",
+      "title": "#4 Minireel/HGhub — ⭐ 12,533",
+      "source": "Rust",
+      "date": "2026-11-03",
+      "summary": "Plug-in media player",
+      "summaryZh": "外掛程式媒體播放器",
+      "url": "https://github.com/Minireel/HGhub"
+    },
+    {
+      "title": "#5 erkamyaman/rust-anything — ⭐ 12,353",
       "source": "Rust",
       "date": "2026-11-16",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kot",
-      "summaryZh": "使用 Rust 逐一重寫您的應用程式，並在每個步驟與原始版本進行比對檢查。適用於 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin",
+      "summaryZh": "使用 Rust 逐一重寫您的應用程式，並在每個步驟中與原始程式碼進行比對檢查。適用於 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin",
       "url": "https://github.com/erkamyaman/rust-anything"
     },
     {
-      "title": "#6 trustno1-coder/VIctory-NVIDIA — ⭐ 9,673",
+      "title": "#6 trustno1-coder/VIctory-NVIDIA — ⭐ 11,212",
       "source": "Rust",
       "date": "2026-11-25",
       "summary": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-",
-      "summaryZh": "VIctory（Xbox Series 相容性層）針對 NVIDIA RTX 顯示卡進行了調整：在 RTX 5070 上，Series X 解析度為 2560x1440，搭配 DLSS，約有 26-30 fps 的表現，DLSS 幀生成為 2x-",
+      "summaryZh": "VIctory（Xbox Series 相容性層）針對 NVIDIA RTX 顯示卡進行了調整：Series X 在 2560x1440 解析度下使用 DLSS，在 RTX 5070 上約有 26-30 fps，DLSS 幀生成 2x-",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
     }
   ],
   "hf": [
     {
-      "title": "#1 thinkingmachines/Inkling-2-Mini — ❤️ 6,788",
+      "title": "#1 thinkingmachines/Inkling-2-Mini — ❤️ 7,021",
       "source": "圖文轉文字",
       "date": "2026-11-17",
-      "summary": "月下載 211,843 次｜任務 圖文轉文字｜框架 transformers",
+      "summary": "月下載 264,829 次｜任務 圖文轉文字｜框架 transformers",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
-      "title": "#2 prism-ml/Ternary-Bonsai-2.5-27B-GGUF — ❤️ 885",
+      "title": "#2 prism-ml/Ternary-Bonsai-2.5-27B-GGUF — ❤️ 1,045",
       "source": "文字生成",
       "date": "2026-11-24",
-      "summary": "月下載 554,366 次｜任務 文字生成｜框架 llama.cpp",
+      "summary": "月下載 793,413 次｜任務 文字生成｜框架 llama.cpp",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
-      "title": "#3 unsloth/Inkling-2-Mini-GGUF — ❤️ 1,757",
-      "source": "圖文轉文字",
-      "date": "2026-11-20",
-      "summary": "月下載 3,926,671 次｜任務 圖文轉文字",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
-    },
-    {
-      "title": "#4 SulphurAI/Sulphur-3 — ❤️ 1,526",
+      "title": "#3 SulphurAI/Sulphur-3 — ❤️ 1,594",
       "source": "—",
       "date": "2026-10-31",
-      "summary": "月下載 888,085 次｜任務 —｜框架 minimax-h3",
+      "summary": "月下載 1,033,077 次｜任務 —｜框架 minimax-h3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3"
     },
     {
-      "title": "#5 Lightricks/LTX-2.5 — ❤️ 13,987",
-      "source": "圖片生成影片",
-      "date": "2026-07-23",
-      "summary": "月下載 3,063,511 次｜任務 圖片生成影片｜框架 diffusion-single-file",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+      "title": "#4 unsloth/Inkling-2-Mini-GGUF — ❤️ 1,836",
+      "source": "圖文轉文字",
+      "date": "2026-11-20",
+      "summary": "月下載 4,564,134 次｜任務 圖文轉文字",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     },
     {
-      "title": "#6 kandinskylab/Kandinsky-ImageSR-2.0 — ❤️ 421",
+      "title": "#5 kandinskylab/Kandinsky-ImageSR-2.0 — ❤️ 541",
       "source": "圖片轉圖片",
       "date": "2026-11-24",
-      "summary": "月下載 1,744 次｜任務 圖片轉圖片｜框架 diffusers",
+      "summary": "月下載 4,002 次｜任務 圖片轉圖片｜框架 diffusers",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
+      "title": "#6 baidu/Unlimited-SVG — ❤️ 413",
+      "source": "圖文轉文字",
+      "date": "2026-11-25",
+      "summary": "月下載 206 次｜任務 圖文轉文字｜框架 transformers",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     }
   ]
 }
