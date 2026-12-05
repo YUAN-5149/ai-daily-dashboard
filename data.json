@@ -1,184 +1,184 @@
 {
-  "lastUpdated": "2026-12-04 19:37（台灣時間）",
+  "lastUpdated": "2026-12-05 12:37（台灣時間）",
   "news": [
+    {
+      "title": "0G Labs Launches 0GM-2.0 AI Model and Issues Urgent Quantum Security Warning",
+      "source": "FF News",
+      "date": "2026-12-05",
+      "summary": "0G Labs Launches 0GM-2.0 AI Model and Issues Urgent Quantum Security Warning FF News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2J3S2RNZERoQmw0bGM2a2g5cjdkNE9STlY2T3ZYaHJ6b3daV3JlZUFEQ3pscUZFTHRCRHl6WEpuTHd4VjdJRWhFUHR0dEVEaDBUQWQxVG5yNmZXWmZGaUtUdVZVMWk0SnZGSmNOR28xSzhjdkRVcUFveWloZU1TdnRmVUFEczNjVnBlZDRzdVJSbUE3?oc=5",
+      "titleZh": "0G Labs 推出 0GM-2.0 AI 型號，並發布緊急量子安全警告",
+      "summaryZh": "0G Labs 推出 0GM-2.0 AI 型號，並發布緊急量子安全警告 FF 新聞"
+    },
+    {
+      "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology",
+      "source": "Fujitsu Global",
+      "date": "2026-12-05",
+      "summary": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion t",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5",
+      "titleZh": "富士通 (Fujitsu) 採用全新的 AI 架構與模型轉換技術，將以轉換器為基礎的大型語言模型 (LLM) 的速度提升高達 10 倍",
+      "summaryZh": "富士通 (Fujitsu) 採用全新的 AI 架構與模型轉換技術，將以轉換器為基礎的大型語言模型 (LLM) 速度提升高達 10 倍。"
+    },
+    {
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "source": "CNBC",
+      "date": "2026-12-05",
+      "summary": "Amazon releases open-weight AI model as potential China crackdown looms CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
+      "titleZh": "隨著中國可能加強取締，Amazon 推出了開放權重的 AI 模型",
+      "summaryZh": "隨著中國可能加強取締，Amazon 推出開放權重的 AI 模型｜CNBC"
+    },
     {
       "title": "DeepSeek limits open-weight release of top models",
       "source": "CASRAI",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "DeepSeek limits open-weight release of top models CASRAI",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDJrbzBtaWFyN3UwSHRYNnZYaEl0OE1WQ25wU3E3V1FtVkZwVXB0S0dDQmRORW1nZi1penNkd29yczV5OHFyb3prLWdRSTY5ZGw2eGIyWmdncVpnT3U1V0VlblplUm9mNzRrdi10OHNvMFdmVkNTbU8zZzJNNmd1ZlpkdWJEZGR2QjdFYjVn?oc=5",
       "titleZh": "DeepSeek 限制頂級車款的開放重量釋放",
       "summaryZh": "DeepSeek 限制頂級車款 CASRAI 的開放重量釋放"
     },
     {
-      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-      "source": "CNBC",
-      "date": "2026-12-04",
-      "summary": "Amazon releases open-weight AI model as potential China crackdown looms CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
-      "titleZh": "隨著中國可能加強取締，Amazon 推出了開放權重的 AI 模型",
-      "summaryZh": "隨著中國可能加強監管，Amazon 推出了開放權重的 AI 模型｜CNBC"
+      "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+      "source": "Reuters",
+      "date": "2026-12-05",
+      "summary": "Amazon unveils new open-weight AI model, faster chip at annual conference Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+      "titleZh": "Amazon 在年度大會上推出全新開放式重量 AI 型號，搭載更快的晶片",
+      "summaryZh": "Amazon 在年度大會上發表全新開放式重量 AI 機型，搭載更快的晶片 路透社"
     },
     {
-      "title": "China’s DeepSeek limits open-source AI models amid safety concerns",
-      "source": "Crypto Briefing",
-      "date": "2026-12-04",
-      "summary": "China’s DeepSeek limits open-source AI models amid safety concerns Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemIxV0RZOHh0bTZsZlp4MklqeG1xOHFLY29VMzFSRFd5d3VDdnhTaUdzd2dNb2lPb18waEtDUTRBMVZhdG42RUwwLXlrdHF1UTdOREJqNG9CX2tod3FQNnBsb1ZaQnpiV3p6SmFwa2VsNHVTbEsxWGJ4WHllaGtBVllvTFNrTF85b0JlV2M5c1d5SHdzekx4ag?oc=5",
-      "titleZh": "中國的 DeepSeek 因安全疑慮而限制開放原始碼的 AI 機型",
-      "summaryZh": "中國的 DeepSeek 因安全疑慮而限制開放原始碼的 AI 機型 Crypto Briefing"
-    },
-    {
-      "title": "MiniMax M4: Benchmarks, Price and Open Weights Status",
-      "source": "Fello AI",
-      "date": "2026-12-04",
-      "summary": "MiniMax M4: Benchmarks, Price and Open Weights Status Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1TLW9RdWItU2w5bV9HM3BiYTh6endMNzgyX2hjN3d3UXpQcjhUbUJFQzM2ZWM2TnI1ZFpaNjM5YUNlb09WeHc?oc=5",
-      "titleZh": "MiniMax M4：基準測試、價格與開放權重狀態",
-      "summaryZh": "MiniMax M4：基準測試、價格與開放權重狀態 Fello AI"
-    },
-    {
-      "title": "MiniMax-M4 Benchmarks, Cost and Capabilities",
-      "source": "Vals AI",
-      "date": "2026-12-04",
-      "summary": "MiniMax-M4 Benchmarks, Cost and Capabilities Vals AI",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IYzEwVTFCZHdaZTRKWFRvX2R3ME52SnNGSFh1UDk0eHNNVzgtTGpvSWV4ak9GSU4zaEVudkhzZVFweW10WUJBWVdYVnpiR1NiZDdkQ1hBT3A?oc=5",
-      "titleZh": "MiniMax-M4 的基準測試、成本與功能",
-      "summaryZh": "MiniMax-M4 基準測試、成本與功能值 AI"
-    },
-    {
-      "title": "Gemini 4 Neon Search: AI Mode Dropdown (Dec 2026)",
-      "source": "explainx.ai",
-      "date": "2026-12-04",
-      "summary": "Gemini 4 Neon Search: AI Mode Dropdown (Dec 2026) explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdl9GVk9VRG5vTFlidV9COVJhUGFHZWFyai1rTVJFQVBBeXh2S21fME0zWEtsNzBNc29jRE9RdWxNdWtOckZYRW1wSEtDYjlwTzVuLTI4YlN0VkJBYzFWbmhtVVRONF9QTzY5RzBwcTBVN1JJOXZuaDNuZS0wNS1FTkQzN2Z4R01K?oc=5",
-      "titleZh": "Gemini 4 Neon 搜尋：AI 模式下拉式選單（2026 年 12 月）",
-      "summaryZh": "Gemini 4 Neon 搜尋：AI 模式下拉式選單（2026 年 12 月）explainx.AI"
+      "title": "Qwen4-35B-A3B: Alibaba's open AI model for agent tasks",
+      "source": "KarloBag.eu",
+      "date": "2026-12-05",
+      "summary": "Qwen4-35B-A3B: Alibaba's open AI model for agent tasks KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFF3TWJ0S3JuYXl3dk1iVGNpTWd4U2hhOThzUXp4VzFzMmtCaVl0MUJHOE9vMGdOZU1yYUMtWmtNNXBlMlpYVVZJUVNNbGJHeUVLVUstV3ppZl9lQzRaNTVtdlZhUGhOWjZ0WWRubDFEVzBfR1E1d1hDeG03MUVlYXp3VG9JU1B4MTNBUEN3NDF2VDBhMEZ2aVpEMVdFVUVZR1lKa2xvQmhDOVdfRnA5c0N3OW54TWs1VTRoTEJR?oc=5",
+      "titleZh": "Qwen4-35B-A3B：阿里巴巴的開放式 AI 模型，適用於代理程式任務",
+      "summaryZh": "Qwen4-35B-A3B：阿里巴巴的開放式 AI 模型，適用於代理程式任務 KarloBag.eu"
     }
   ],
   "video": [
     {
-      "title": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in",
-      "source": "South China Morning Post",
-      "date": "2026-12-04",
-      "summary": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWdUS2ZwT1UxV1BlX2ZlX09WUFdOOGJrZzg1N0NEY1FqdlN5NmxYV1lwNHBOU1JqSTg3dUFfYXdLVV9fam95bEVOdTQyOUxULTN5Q0xtT3VsbUpueVcwd1E0WVAzeEMwN3BhTWJzZ2RrZXNZX3lzWk4yTU1md1dZa0RqU21mYUhSNTRQRTlCbV9hTV9wX1NQeXRRYUVUMTBhLWlUUjMtbTJzZ2xEWVR5RHBB0gGyAUFVX3lxTE80d0ExamQyaFlUcXR6QWZqcERpWG1zUm1ZSlRpbC1FMHFKeTE1eng3YnlJT3hTUERROG45dEZSOWZtQ3VlQkJpYWl0bFZwYU5HYWJKcFc4UUJnWlFtZnJhYzNOcUJFRHNXT2JMMGwwLW9EVGVZUC16enE2VTMyVmhHaEVoTWJZNkZFMklfWk5ab3dCUWhkSmpHazlqTFkxQmpMamtkaXVPWnlVSDMxSXFsaXc?oc=5",
-      "titleZh": "字節跳動的 CapCut AI 影片工具以 ChatGPT 外掛程式的身份贏得一席之地",
-      "summaryZh": "字節跳動的 CapCut AI 影片工具榮獲《南華早報》 ChatGPT 外掛程式獎項"
-    },
-    {
       "title": "Top 11 AI music video generator picks in 2026",
       "source": "The Music Universe",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "Top 11 AI music video generator picks in 2026 The Music Universe",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHM3cUU1OURDTTQ1eHU5bktVOFdxX2N2d25pQmp3LWMya0xqdzllVHlHLUEyVUNMT2N0YVM4dVQyUjktYkJSTlNHT1BBdzRodkVsZXdvaUVpNU5vekNoU2d6NGxEOFFLcTVGd3FRR0R2ZV82YkJsVGY1eDNTaFQ4bw?oc=5",
       "titleZh": "2026 年 11 大 AI 音樂影片產生器精選",
       "summaryZh": "2026 年 11 大 AI 音樂影片產生器精選 The Music Universe"
     },
     {
+      "title": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in",
+      "source": "South China Morning Post",
+      "date": "2026-12-05",
+      "summary": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmNPVUFxTzcydFNNZzYyOUpscVRramIwREh0YURRUGNkb0dkYV9Oc3JVUmlUQzZ5YnBtWEQ1cUlHc2NVbE91dFBvRXF3dF96SEpkai15dzV2TGVjWFJUci13QlpkSUY4NUZpX19nc1FtbFVTQnNjTWZQdF8weVl2TnV6bU50b1hiY1hXTzduVUI4S2loajlUV2JmUUwyb0lqWTEyUy1HRkZvV09vdEJOOE5yMUFXYjFOV2hPaDFCTDBBUFE?oc=5",
+      "titleZh": "字節跳動的 CapCut AI 影片工具以 ChatGPT 外掛程式的身份贏得一席之地",
+      "summaryZh": "字節跳動的 CapCut AI 影片工具以 ChatGPT 外掛程式的身份入選《南華早報》"
+    },
+    {
       "title": "Best AI Video Generators: 5 Tested, No Single Winner [2026]",
       "source": "shattered.io",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "Best AI Video Generators: 5 Tested, No Single Winner [2026] shattered.io",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWdWdjNuSDJwRW55Z1RvUTlNRS0tUzFQZ0xVekg0ZzBYS09MTVRueXNhVDFZV0QxOWlQdG9EbW9UWWFIQXA4S0EyTDJqck5HTlRfNkZVa1RGUTd2dWR3cm9CNGZvV1h6QzFOQjJxY0VMMlpqalNzRXRMWW52bUdlalBqUTllYm9O?oc=5",
-      "titleZh": "最佳 AI 影片產生器：測試 5 款，無明顯優勝者 [2026]",
+      "titleZh": "最佳 AI 影片產生器：5 款已測試，沒有絕對贏家 [2026]",
       "summaryZh": "最佳 AI 影片產生器：測試 5 款，沒有絕對贏家 [2026] shattered.io"
     },
     {
       "title": "From FaceU to CapCut to AI Video: The Team Behind ByteDance’s Imaging Apps Bets on Flova",
       "source": "TradingView",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "From FaceU to CapCut to AI Video: The Team Behind ByteDance’s Imaging Apps Bets on Flova TradingView",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjNCZ2E2SmZzY0JNSHpJLWZ1bDhheHJ0ejk3V0EwenFJemMxaXVaSEZVdUhnMXkySlBrOC1Lc1hiTVotNWk2UEQxb0FJd1pkcmNoUzBDSlFWTTF5M19yUmFfN054bDlkYUlFaGZUeGgzZVlZX2Jnbng2X2ZNXzRlbjNuTmt6TFNNd3Q0d0w5SEtNMVNteXRzd0o0UWh2ZjQzREtXU09zWXZINHlkWUVrZzBVV0VIeDJqTnZGMzBfWllGWXo4TFM4V3RtR0RmQy14OXRGLVY5bFA?oc=5",
-      "titleZh": "從 FaceU 到 CapCut 再到 AI 影片：ByteDance 影像應用程式背後的團隊押寶 Flova",
+      "titleZh": "從 FaceU 到 CapCut 再到 AI 影片：幕後團隊押寶在字節跳動的影像應用程式 Flova 上",
       "summaryZh": "從 FaceU 到 CapCut 再到 AI 影片：字節跳動影像應用程式背後的團隊押注 Flova TradingView"
+    },
+    {
+      "title": "Best AI Music Video Generator Apps for 2027: 7 Tools Compared",
+      "source": "Critical Hit",
+      "date": "2026-12-05",
+      "summary": "Best AI Music Video Generator Apps for 2027: 7 Tools Compared Critical Hit",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkZnbi1fZXNzYkN3NXpCTzZldG9rZ2xOODVoZTN1dXNUOWRERmhrMlEwS0IybWtEZGRhUFRHODVWLUo3SjdOUFVIc25pS0JBZFQxRlB5azBhUDhBaUQ2Q2IxNEpYNGVwQU9FeXdWanZNNzd1OVdmVkpVaGh6ejNtUVFBa1ViUQ?oc=5",
+      "titleZh": "2027 年最佳 AI 音樂影片製作器應用程式：7 款工具比較",
+      "summaryZh": "2027 年最佳 AI 音樂影片製作 App：7 款工具比較大成功"
     },
     {
       "title": "Best AI Video Generators in 2026: 11 Tools Compared",
       "source": "Cryptopolitan",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "Best AI Video Generators in 2026: 11 Tools Compared Cryptopolitan",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnJ6ZGpmY1hUN1JVVnUzSWZDUFE3WXVwRXBNNGpYVnNOeW4xWkNmMWxiT0FnMkU5RU8xSFhEem9Zd3hPaXZxQW9lZkRRZjc3VHU1YlFtVk5CTktveU5QbDViSWRRSy13LV9HTmhDTnQyRGt0ZjRJMTVfN2JWNjdubw?oc=5",
       "titleZh": "2026 年最佳 AI 影片產生器：11 款工具比較",
       "summaryZh": "2026 年最佳 AI 影片產生器：11 款工具比較 Cryptopolitan"
-    },
-    {
-      "title": "11 Best AI Music Video Generator Tools 2026",
-      "source": "Nerdbot",
-      "date": "2026-12-04",
-      "summary": "11 Best AI Music Video Generator Tools 2026 Nerdbot",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTGo0MlRDa0xLNGtHSDBFcFJNZXZwOUdaNUpwLVltLWVLYXJBdTNFTzd6ZXpIZG1OR0Z4NFA0R0x5RmtwUmF0TWRHR05WVkJtYVJsaTh2dlc2TmVRUXMzTmlaSldqczFtWnpNZ2pxR2w0dVhiT0V2aUo4dWVrOGVmNg?oc=5",
-      "titleZh": "2026 年 11 款最佳 AI 音樂影片製作工具",
-      "summaryZh": "2026 年 11 款最佳 AI 音樂影片製作工具 Nerdbot"
     }
   ],
   "slides": [
     {
+      "title": "Claude Design: Anthropic’s AI Design Tool Explained (Access, Pricing, Use Cases)",
+      "source": "Fello AI",
+      "date": "2026-12-05",
+      "summary": "Claude Design: Anthropic’s AI Design Tool Explained (Access, Pricing, Use Cases) Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fc0tZNDF6a1pOV0dsbGxsUF9pNl9iNlBLd0NncTR4ZjVBYjNJLW9UZl9fRDBQdkJXR2dxclM5LTZHQjJFd3hkZnVhZFJCa096V0hBX1U4cw?oc=5",
+      "titleZh": "Claude 設計：Anthropic 的 AI 設計工具說明（存取、定價、使用案例）",
+      "summaryZh": "Claude 設計：Anthropic 的 AI 設計工具說明（存取、定價、使用案例）Fello AI"
+    },
+    {
       "title": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot",
       "source": "theoptimist.news",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "AWS Quick Docs, Sheets & Slides Rival Microsoft 365 Copilot theoptimist.news",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2t4czhydzJlem9ZT1RhVURfWk5fT3RTN1gxOWY0RWtjUE1RRE5zeTlvWC14VEJBaVBnU2M5UXotZVEyWGxKODFpQ21CUXJsUnJBdnBaajVhamFFS3cyMjJYZVlqU1Joa043MXlHTktMTzExY19LcGdDb01haVE0cU1B?oc=5",
       "titleZh": "AWS Quick Docs、Sheets 與 Slides 的競爭對手 Microsoft 365 Copilot",
-      "summaryZh": "AWS 快速文件、試算表與簡報對手 Microsoft 365 Copilot theoptimist.news"
+      "summaryZh": "AWS 快速文件、試算表與投影片對手 Microsoft 365 Copilot theoptimist.news"
     },
     {
       "title": "Introducing a new design for Microsoft 365 Copilot",
       "source": "Microsoft",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "Introducing a new design for Microsoft 365 Copilot Microsoft",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWFDMS1yTGNvLUFhdzE5QVNGTzFxa25hNGxQc3JkSXNwNnJRWkNwZ0xneEctRm5QTVJSeFdhZklzTXR3TkJXbVBOcU1ZQ2h6WWdCRXdTSXdfU19GOE5wOEZGY0JVOHR3V1NEWlFBZnV1Q2E4M1hDVkQxekljMk85T2RVWVJJaTl5WjkwcDFPLXZHd0RzTnh2OXBUZ3BJanV6NHQ3eTNYQ25HSlE?oc=5",
       "titleZh": "隆重推出 Microsoft 365 Copilot 的全新設計",
       "summaryZh": "隆重推出 Microsoft 365 Copilot Microsoft 的全新設計"
     },
     {
-      "title": "Most Popular AI Tools Students Use for Learning Today",
-      "source": "Simplilearn.com",
-      "date": "2026-12-04",
-      "summary": "Most Popular AI Tools Students Use for Learning Today Simplilearn.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1seDktVlhDV1FzbGpscXYxY29PS2kzdjc2R0Rjbmt6em5mbWhPNXdDYnJUOGQ1X3hLZ25yU2c3Z2tldnV2RDdOckt5bG05ME82OVBkT3FMMmU2b25Rdmx0UWdOdTNDQVdydFdUVkFPdmhGTjQ3aU1IMFB5UQ?oc=5",
-      "titleZh": "當今學生學習時最常使用的 AI 工具",
-      "summaryZh": "當今學生學習最常用的 AI 工具 Simplilearn.com"
+      "title": "Copilot in PowerPoint (2026): Decks From a Prompt or File",
+      "source": "explainx.ai",
+      "date": "2026-12-05",
+      "summary": "Copilot in PowerPoint (2026): Decks From a Prompt or File explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zcWhQOEd1a1ZvX2djUGtHRlgydTNHUHZ3LTY3RUlLMXpSVWR3aG9YamZIa2xYa2o0d1QteTItZlIzaGE2dW1lNU5IdF9BblZ6X1h5TlZoTW1DVmtSTzFXankwSTV0ZWttZEVxTWk4bUxEblhUOFE?oc=5",
+      "titleZh": "Copilot in PowerPoint (2026)：從提示或檔案建立簡報",
+      "summaryZh": "Copilot in PowerPoint (2026)：從提示或檔案建立簡報 explainx.AI"
     },
     {
       "title": "I tested AI presentation tools across Google Slides, PowerPoint, and Claude Design; one clear winner generated professional decks",
       "source": "Android Police",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": "I tested AI presentation tools across Google Slides, PowerPoint, and Claude Design; one clear winner",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdTdrSldaYWltYnhIOFl3TjdLOHY2allSSWtzX3hJZ3VwREpTN3RDa2pXNUpGMHRDaXJySlFLd01FVjNyYm5tcVZSX1JUaVBLZFRFRkR4Z3VNclg0ckZBd2FKQzVnWnhDMU1iS2dGSHN0YWVfN1Q3TWhJZVpPQnRjbW52NWFyTHpkZmRsS01rNWdFMFpIZ0k3MEo3UTZ0ZjByQU9PdjZaN0RPMjM3UlBNS3c2czg0Q3JT?oc=5",
-      "titleZh": "我測試了 AI 簡報工具，包括 Google 投影片、PowerPoint 和 Claude Design；其中一個明顯的贏家製作出專業的簡報。",
+      "titleZh": "我測試了 AI 簡報工具，包括 Google 投影片、PowerPoint 和 Claude Design；其中一個明顯的贏家製作出了專業的簡報。",
       "summaryZh": "我測試了 Google 投影片、PowerPoint 和 Claude Design 等 AI 簡報工具；其中有一個明顯的贏家"
     },
     {
-      "title": "Copilot in PowerPoint (2026): Decks From a Prompt or File",
-      "source": "explainx.ai",
-      "date": "2026-12-04",
-      "summary": "Copilot in PowerPoint (2026): Decks From a Prompt or File explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zcWhQOEd1a1ZvX2djUGtHRlgydTNHUHZ3LTY3RUlLMXpSVWR3aG9YamZIa2xYa2o0d1QteTItZlIzaGE2dW1lNU5IdF9BblZ6X1h5TlZoTW1DVmtSTzFXankwSTV0ZWttZEVxTWk4bUxEblhUOFE?oc=5",
-      "titleZh": "Copilot 在 PowerPoint (2026)：從提示或檔案建立簡報",
-      "summaryZh": "Copilot in PowerPoint (2026)：從提示或檔案建立簡報 explainx.AI"
-    },
-    {
-      "title": "New tech features for Dec-Feb 2026: Excel, Teams, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++",
+      "title": "New tech features for June-Sep 2026: Excel, Teams, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++",
       "source": "ICAEW.com",
-      "date": "2026-12-04",
-      "summary": "New tech features for Dec-Feb 2026: Excel, Teams, Google Sheets, Chat GPT, M365, Power BI, Canva, Zo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa25aU3hVay1sbmVENFF6U1o2bGVPZnBpN0pIWG5DSE5yVVFfMHpHRXI5MXZEZmRVYlJlM19XLTlPb29yeE14S191VUl2dTZwWmQ3ampodFpCRWpLTTNaTloydFU1NmpRd2xKM3RBc0dKdWsyX1BwME8yWWQzWWhraU03TmFkWkRqanpxVHkyelJzWUc3NEdscnNpc1V6S1VHeUdpT0lNbnItWnZSdHNTYUh2Y0ZfYnJl?oc=5",
-      "titleZh": "2026 年 12 月至 2 月的新技術功能：Excel、Teams、Google 試算表、Chat GPT、M365、Power BI、Canva、Zoom ++",
-      "summaryZh": "2026 年 12 月至 2 月的新技術功能：Excel、Teams、Google 試算表、Chat GPT、M365、Power BI、Canva、Zo"
+      "date": "2026-12-05",
+      "summary": "New tech features for June-Sep 2026: Excel, Teams, Google Sheets, Chat GPT, M365, Power BI, Canva, Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUJOb19VVk9acWZXQndNNUpPZVZTRjdxZlo2VWoyREczMm9vTzZETEJwSHB3VHRZY2NnMDEtM2NQWm0xdEJKNTdIbVRSdnpBeVN1R19uVlhmOVNEVVZTb0dZVGY0OTU5QkQ3UVJBcEd0cFFBN3otc3paN3Ria0ZOTkFESzRBWVNrR29LLWxFcHZ4bE5UMm1sZEdNdDhXb0FVQUU4cm85WVR4RVJpcndUSTVXVWRZeUloTmFpdw?oc=5",
+      "titleZh": "2026 年 6 月至 9 月的新技術功能：Excel、Teams、Google 試算表、Chat GPT、M365、Power BI、Canva、Zoom ++",
+      "summaryZh": "2026 年 6 月至 9 月的新技術功能：Excel、Teams、Google 試算表、Chat GPT、M365、Power BI、Canva、Z"
     }
   ],
   "github": [
     {
-      "title": "#1 erkamyaman/rust-anything — ⭐ 13,636",
+      "title": "#1 erkamyaman/rust-anything — ⭐ 14,091",
       "source": "Rust",
       "date": "2026-11-16",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kot",
-      "summaryZh": "使用 Rust 逐一重寫您的應用程式，並在每個步驟與原始版本進行比對檢查。適用於 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin",
+      "summaryZh": "使用 Rust 逐一重寫您的應用程式，並在每個步驟與原始程式碼進行比對。適用於 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin",
       "url": "https://github.com/erkamyaman/rust-anything"
     },
     {
-      "title": "#2 ersinkoc/phonebox — ⭐ 11,691",
+      "title": "#2 ersinkoc/phonebox — ⭐ 12,058",
       "source": "JavaScript",
       "date": "2026-11-07",
       "summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI ",
@@ -186,7 +186,7 @@
       "url": "https://github.com/ersinkoc/phonebox"
     },
     {
-      "title": "#3 huami1314/GestaltX — ⭐ 9,300",
+      "title": "#3 huami1314/GestaltX — ⭐ 9,321",
       "source": "Swift",
       "date": "2026-11-09",
       "summary": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
@@ -194,71 +194,71 @@
       "url": "https://github.com/huami1314/GestaltX"
     },
     {
-      "title": "#4 4lwayz/portwatch-vi — ⭐ 8,399",
+      "title": "#4 4lwayz/portwatch-vi — ⭐ 8,474",
       "source": "JavaScript",
       "date": "2026-11-21",
       "summary": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "summaryZh": "《GTA VI》現在可以在 PC 上運行了嗎？社群重新編譯與模擬進度的即時追蹤器，每日更新。",
+      "summaryZh": "《GTA VI》現在能在 PC 上運行了嗎？社群重新編譯與模擬工作的即時追蹤器，每日更新。",
       "url": "https://github.com/4lwayz/portwatch-vi"
     },
     {
-      "title": "#5 Hut-hzf/ung220z-tool — ⭐ 7,223",
+      "title": "#5 wrong-nebula/forma — ⭐ 8,000",
+      "source": "Rust",
+      "date": "2026-12-02",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "summaryZh": "為 AI 代理程式打造的 1.2 MB 純 Rust 重寫版無介面 Blender：3D B-rep 建模引擎、CLI 和 MCP 伺服器",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "title": "#6 Hut-hzf/ung220z-tool — ⭐ 7,285",
       "source": "Python",
       "date": "2026-11-15",
       "summary": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
       "summaryZh": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
       "url": "https://github.com/Hut-hzf/ung220z-tool"
-    },
-    {
-      "title": "#6 wrong-nebula/forma — ⭐ 6,558",
-      "source": "Rust",
-      "date": "2026-12-02",
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "summaryZh": "為 AI 代理程式打造的 1.2 MB 純 Rust 重寫版無介面 Blender——3D B-rep 建模引擎、CLI 和 MCP 伺服器",
-      "url": "https://github.com/wrong-nebula/forma"
     }
   ],
   "hf": [
     {
-      "title": "#1 Qwen/Qwen4-35B-A3B — ❤️ 2,891",
+      "title": "#1 Qwen/Qwen4-35B-A3B — ❤️ 4,430",
       "source": "圖文轉文字",
       "date": "2026-12-03",
-      "summary": "月下載 12 次｜任務 圖文轉文字｜框架 transformers",
+      "summary": "月下載 33,535 次｜任務 圖文轉文字｜框架 transformers",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "title": "#2 Amazon-FMR/Ergo — ❤️ 2,118",
+      "title": "#2 Amazon-FMR/Ergo — ❤️ 2,261",
       "source": "文字生成",
       "date": "2026-11-23",
-      "summary": "月下載 10,312 次｜任務 文字生成｜框架 transformers",
+      "summary": "月下載 17,772 次｜任務 文字生成｜框架 transformers",
       "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
-      "title": "#3 baidu/Unlimited-SVG — ❤️ 1,697",
+      "title": "#3 baidu/Unlimited-SVG — ❤️ 1,828",
       "source": "圖文轉文字",
       "date": "2026-11-25",
-      "summary": "月下載 20,060 次｜任務 圖文轉文字｜框架 transformers",
+      "summary": "月下載 23,118 次｜任務 圖文轉文字｜框架 transformers",
       "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
-      "title": "#4 thinkingmachines/Inkling-2-Mini — ❤️ 4,081",
-      "source": "圖文轉文字",
-      "date": "2026-11-17",
-      "summary": "月下載 300,528 次｜任務 圖文轉文字｜框架 transformers",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "title": "#5 unsloth/Qwen4-35B-A3B-GGUF — ❤️ 841",
+      "title": "#4 unsloth/Qwen4-35B-A3B-GGUF — ❤️ 1,485",
       "source": "圖文轉文字",
       "date": "2026-12-03",
-      "summary": "月下載 0 次｜任務 圖文轉文字",
+      "summary": "月下載 3,578,373 次｜任務 圖文轉文字",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
-      "title": "#6 prism-ml/Ternary-Bonsai-2.5-27B-GGUF — ❤️ 1,192",
+      "title": "#5 thinkingmachines/Inkling-2-Mini — ❤️ 3,975",
+      "source": "圖文轉文字",
+      "date": "2026-11-17",
+      "summary": "月下載 326,255 次｜任務 圖文轉文字｜框架 transformers",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "title": "#6 prism-ml/Ternary-Bonsai-2.5-27B-GGUF — ❤️ 1,246",
       "source": "文字生成",
       "date": "2026-11-24",
-      "summary": "月下載 962,541 次｜任務 文字生成｜框架 llama.cpp",
+      "summary": "月下載 1,053,547 次｜任務 文字生成｜框架 llama.cpp",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     }
   ]
