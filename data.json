@@ -1,66 +1,66 @@
 {
-  "lastUpdated": "2026-12-28 11:06（台灣時間）",
+  "lastUpdated": "2026-12-29 12:48（台灣時間）",
   "news": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "date": "2026-12-29",
+      "summary": "A Sonnet for Another Machine OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+      "titleZh": "為另一台機器寫的十四行詩",
+      "summaryZh": "〈致另一台機器之十四行詩〉OpenAI"
+    },
+    {
+      "title": "India Asks If AI Models Need Pre-Release Tests",
+      "source": "CASRAI",
+      "date": "2026-12-29",
+      "summary": "India Asks If AI Models Need Pre-Release Tests CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
+      "titleZh": "印度詢問 AI 車型是否需要進行上市前測試",
+      "summaryZh": "印度詢問 AI 機型是否需要進行 CASRAI 上市前測試"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "source": "METR",
+      "date": "2026-12-29",
+      "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems METR",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
+      "titleZh": "對 Anthropic 的代理商管控與監控系統進行獨立評估",
+      "summaryZh": "對 Anthropic 的代理商管控與監控系統的獨立評估 METR"
+    },
+    {
+      "title": "Teare on American AI: 21 December Models, 0 Details",
+      "source": "shattered.io",
+      "date": "2026-12-29",
+      "summary": "Teare on American AI: 21 December Models, 0 Details shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGJDdTdrN1dCUFJVSzZOSVFMLVg0QlFEMlNzd2ZsbGNhU20tUDc5c1dHdEdudFFDaTBNV016bVJ4TnhiaWZQUUtUUEJzWkNzOW1CalhaV2pPcUdWV1Fxa0FwLW5QT3FCX1o5RG9YTk1iUWUyVndBR2VzSkI4cldmbTJLeXlmN2xwSTkyc09FYzFfcHhCR3c?oc=5",
+      "titleZh": "Teare 談美國 AI：21 款車型，0 項細節",
+      "summaryZh": "Teare 於美國 AI：12 月 21 日模型，0 項詳細資訊 shattered.io"
+    },
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
       "source": "Anthropic",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
       "titleZh": "隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6",
       "summaryZh": "隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6 Anthropic"
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "source": "OpenAI",
-      "date": "2026-12-28",
-      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
-      "titleZh": "隆重推出 GPT‑6.2 Daybreak 系列的網路與網路關鍵款式",
-      "summaryZh": "隆重介紹 Daybreak OpenAI 的 GPT‑6.2 網路與網路關鍵款式"
-    },
-    {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
       "source": "The Hacker News",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
       "titleZh": "Anthropic 和 OpenAI 推出全新 AI 機型，具備更強大的進攻性網路能力",
       "summaryZh": "Anthropic 和 OpenAI 推出全新 AI 機型，具備更強大的進攻性網路能力《駭客新聞》"
-    },
-    {
-      "title": "India Asks If AI Models Need Pre-Release Tests",
-      "source": "CASRAI",
-      "date": "2026-12-28",
-      "summary": "India Asks If AI Models Need Pre-Release Tests CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
-      "titleZh": "印度詢問 AI 車款是否需要進行上市前測試",
-      "summaryZh": "印度詢問 AI 機型是否需要進行 CASRAI 預先發布測試"
-    },
-    {
-      "title": "Teare on American AI: 21 December Models, 0 Details",
-      "source": "shattered.io",
-      "date": "2026-12-28",
-      "summary": "Teare on American AI: 21 December Models, 0 Details shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGJDdTdrN1dCUFJVSzZOSVFMLVg0QlFEMlNzd2ZsbGNhU20tUDc5c1dHdEdudFFDaTBNV016bVJ4TnhiaWZQUUtUUEJzWkNzOW1CalhaV2pPcUdWV1Fxa0FwLW5QT3FCX1o5RG9YTk1iUWUyVndBR2VzSkI4cldmbTJLeXlmN2xwSTkyc09FYzFfcHhCR3c?oc=5",
-      "titleZh": "Teare 談美國 AI：12 月 21 日車款，0 項詳細資訊",
-      "summaryZh": "Teare 於美國 AI：12 月 21 日車款，0 項詳細資訊 shattered.io"
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "source": "METR",
-      "date": "2026-12-28",
-      "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems METR",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
-      "titleZh": "對 Anthropic 的代理商管控與監控系統進行獨立評估",
-      "summaryZh": "對 Anthropic 的代理商管控與監控系統的獨立評估 METR"
     }
   ],
   "video": [
     {
       "title": "11 Best AI Video Tools for Social Media in 2026",
       "source": "PC Tech Magazine",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "11 Best AI Video Tools for Social Media in 2026 PC Tech Magazine",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDBpTk1XdDg4LW9hSkdVck1JbkVaU1I4cDNENnJjekdZY2QxTTVtSXFmMExZeElZbG1saGdod2hRanBfSnMyem80Qm1HZENveGpvbV90QnJKWGpoZ1NzbmpQNHlYR0hEamtaTHoyVHJnb296RnBERkNSM0VFcFE0dUZYR2M?oc=5",
       "titleZh": "2026 年適用於社群媒體的 11 款最佳 AI 影片工具",
@@ -69,7 +69,7 @@
     {
       "title": "11 Best AI Music Video Generator Tools in 2026",
       "source": "Film Threat",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "11 Best AI Music Video Generator Tools in 2026 Film Threat",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWR2enIxQVBSNDRoQXRNcWl1c256MDJzT3NvaUV6bVd1ZDZQbV8tU2FXVTd1RkZCUksyd0RwVlVfUEVzTjJvRXRacXJ2Y2g3eGhSUTFGU1Z5UDIySUwxSHpxNVRGazV6VG1JT1VhNXBHOFR6RXFldDByRXMtcDliODYtR3ZHUQ?oc=5",
       "titleZh": "2026 年 11 款最佳 AI 音樂影片製作工具",
@@ -78,7 +78,7 @@
     {
       "title": "Best AI Video Tools for Creators: 8 Picks and Pricing - Everything-PR",
       "source": "Google 新聞",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best AI Video Tools for Creators: 8 Picks and Pricing Everything-PR",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtOE5Jd1ZkbWs2S3lZMXdWdzlGTlR6QWJnV0pCTzFMM3VkM1dIV3lvYVZFb3VvR1dSUXZfYU5tT0ZyRjB4MWV0cVJQYVBmZ3NtOE9ITU9uYW1COTBJb3c?oc=5",
       "titleZh": "適合創作者的最佳 AI 影片工具：8 款精選與價格 - Everything-PR",
@@ -87,25 +87,25 @@
     {
       "title": "Best Free AI Video Generators 2026: Daily Credits Compared",
       "source": "Fello AI",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best Free AI Video Generators 2026: Daily Credits Compared Fello AI",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05R1VuQ3ZaMFdnZUJOZTVCc25ibHlfSWJIa0dfTHpabVlaVzdsUXVQeEhpY2VEQzd0b0pRV2dBQTFEUXB5MmVJemphaG1VWUFXY1VPblhOWlN1LUxZd0tn?oc=5",
       "titleZh": "2026 年最佳免費 AI 影片產生器：每日點數比較",
-      "summaryZh": "2026 年最佳免費 AI 影片產生器：每日點數比較 Fello AI"
+      "summaryZh": "2026 年最佳免費 AI 影片產生器：Fello AI 每日點數比較"
     },
     {
       "title": "Best AI Video Generators: 5 Tested, No Single Winner [2026]",
       "source": "shattered.io",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best AI Video Generators: 5 Tested, No Single Winner [2026] shattered.io",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWdWdjNuSDJwRW55Z1RvUTlNRS0tUzFQZ0xVekg0ZzBYS09MTVRueXNhVDFZV0QxOWlQdG9EbW9UWWFIQXA4S0EyTDJqck5HTlRfNkZVa1RGUTd2dWR3cm9CNGZvV1h6QzFOQjJxY0VMMlpqalNzRXRMWW52bUdlalBqUTllYm9O?oc=5",
-      "titleZh": "最佳 AI 影片產生器：測試 5 款，沒有唯一贏家 [2026]",
-      "summaryZh": "最佳 AI 影片產生器：測試 5 款，無明顯優勝者 [2026] shattered.io"
+      "titleZh": "最佳 AI 影片產生器：測試 5 款，沒有絕對的贏家 [2026]",
+      "summaryZh": "最佳 AI 影片產生器：測試 5 款，沒有一款脫穎而出 [2026] shattered.io"
     },
     {
       "title": "Best Platforms to Use Muse Video 2.0: Meta’s Latest Release",
       "source": "Cybernews",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best Platforms to Use Muse Video 2.0: Meta’s Latest Release Cybernews",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDE1WTk3elBpU09UYTNBWlpMMExhR2VpR0dSUEYxMkNsT1JsUnh5M19HRFFuVS1peDhuZkZZRkc4S0dzbFFnTWQ4UjYzUnpjeUlPUTh3LTk1blBxUnlVcFdnYjVzWUhTZnZWdGhJLWt6Y3dsX29QWE1faW8zWFlSZHNhaGZCb0JDN0lpTmwwQlRqZDlaNGJtLTAxM3U?oc=5",
       "titleZh": "使用 Muse Video 2.0 的最佳平台：Meta 的最新版本",
@@ -114,27 +114,27 @@
   ],
   "slides": [
     {
-      "title": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid",
-      "source": "Fello AI",
-      "date": "2026-12-28",
-      "summary": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYzdLaXd0SzFBQ1k4b1hyX1dCSEt3WGVFeDV5YXl4Slpzc1EzQjVLTVFKUzJkdU5ZVzlmbmNYemhSREZMZkFUckFyYl9vdw?oc=5",
-      "titleZh": "什麼是 Canva AI？Cora 與 AI 2.0 說明：免費版與付費版比較",
-      "summaryZh": "什麼是 Canva AI？Cora 與 AI 2.0 說明：免費版與付費版 Fello AI 比較"
-    },
-    {
       "title": "Best AI Presentation Makers in 2026: Pricing, PowerPoint Export and Credit Limits Compared",
       "source": "Windows Forum",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best AI Presentation Makers in 2026: Pricing, PowerPoint Export and Credit Limits Compared Windows F",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUll3Sk45bFBsVFlSMmZMRmhtdDgwVUlhRXMzMFZHbHZSWnplVFdPR2k3RzY1dVl4dmJjcG1jU1hlRmg5QWhnbGJZbjBOLVdHYmhjNHBadUdaT0htNm1TbWFOMmctQTFERWNRb3dHNVpDNEt0eDM3cFoyRkhOWlZlTGt5SmRUaHE0WHdzRTIwZk5tc2J1ZDlyUDFINXlnemlzZkxqVEY1VHpZSmRGcnNJd29VUXkyWGdwN3VQM3RzbDM2aERl?oc=5",
       "titleZh": "2026 年最佳 AI 簡報製作工具：價格、PowerPoint 匯出與信用額度比較",
       "summaryZh": "2026 年最佳 AI 簡報製作工具：價格、PowerPoint 匯出與信用額度比較 Windows F"
     },
     {
+      "title": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid",
+      "source": "Fello AI",
+      "date": "2026-12-29",
+      "summary": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYzdLaXd0SzFBQ1k4b1hyX1dCSEt3WGVFeDV5YXl4Slpzc1EzQjVLTVFKUzJkdU5ZVzlmbmNYemhSREZMZkFUckFyYl9vdw?oc=5",
+      "titleZh": "什麼是 Canva AI？Cora 與 AI 2.0 說明：免費版與付費版比較",
+      "summaryZh": "什麼是 Canva AI？Cora 與 AI 2.0 說明：免費版與付費版 Fello AI"
+    },
+    {
       "title": "Introducing a new design for Microsoft 365 Copilot",
       "source": "Microsoft",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Introducing a new design for Microsoft 365 Copilot Microsoft",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWFDMS1yTGNvLUFhdzE5QVNGTzFxa25hNGxQc3JkSXNwNnJRWkNwZ0xneEctRm5QTVJSeFdhZklzTXR3TkJXbVBOcU1ZQ2h6WWdCRXdTSXdfU19GOE5wOEZGY0JVOHR3V1NEWlFBZnV1Q2E4M1hDVkQxekljMk85T2RVWVJJaTl5WjkwcDFPLXZHd0RzTnh2OXBUZ3BJanV6NHQ3eTNYQ25HSlE?oc=5",
       "titleZh": "隆重推出 Microsoft 365 Copilot 的全新設計",
@@ -143,7 +143,7 @@
     {
       "title": "Best AI Presentation Generators in 2026: Tested on PDFs, Reports and Spreadsheets",
       "source": "Alphr",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best AI Presentation Generators in 2026: Tested on PDFs, Reports and Spreadsheets Alphr",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE51TVQtMUJJS2xwSEtJYlNYRXREdWRBYU1LQkhHc1ViSW44eVlBRTZEeEMxc2dnS0llM2RHOVpKVUJvREdzbk44UWt5NnVmNW5tWTJ1cFk4Wl8xUWMxVldXdWIxbUdCZm43eTVEVlZGMTA0a2lWZnVTcjlNWjFEenNCWFk5cHF0ZlZTLUZ5Nk5jbTVPa1E2c0R4MC15NWhaWU9Caw?oc=5",
       "titleZh": "2026 年最佳 AI 簡報產生器：已針對 PDF、報告與試算表進行測試",
@@ -152,7 +152,7 @@
     {
       "title": "New tech features for Oct-Nov 2026: Excel, Copilot, Google Sheets, Chat GPT, M365, Power BI, Canva, Zoom ++",
       "source": "ICAEW.com",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "New tech features for Oct-Nov 2026: Excel, Copilot, Google Sheets, Chat GPT, M365, Power BI, Canva, ",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnVxdmJUcFFNYWExaXo5a1FpdkY1eTFYeDFDYlZVb1cyZ1lPNmpmOHdGUWZhVWViWDNoM1IyZGpSWkM3NTJhS2JGQnU0Ml9mbHdtamVjcENIZGluaXBhVzVCMkotTmVzU1hDcmp3a1FMU2F3em1PcE1sWHliOEZUUlE3U2NkU0FvWmE1aDgyV21sTDY0V2Y2RTY2Qmd0ZndUYXF1VU05ZTJfazVubjRFNlFSZU9NdlBTTUtUMk1nLXo?oc=5",
       "titleZh": "2026 年 10 月至 11 月的新技術功能：Excel、Copilot、Google 試算表、Chat GPT、M365、Power BI、Canva、Zoom ++",
@@ -161,7 +161,7 @@
     {
       "title": "Best AI Presentation Makers in 2026: 10 Tools Compared, Including the One You Might Already Own",
       "source": "Memeburn",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "summary": "Best AI Presentation Makers in 2026: 10 Tools Compared, Including the One You Might Already Own Meme",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYVkx0SERxNlZWOHNET3g1dW1TcTdXRTVLRHM4cE5uaUhrMmtfSzEzMk40ZXpSRmg0RWtZYkxkZ0h3YkRaY0FmenBLeTh5QnYxMExzQkVPamtQR3c1d2c?oc=5",
       "titleZh": "2026 年最佳 AI 簡報製作工具：比較 10 款工具，包括您可能已經擁有的工具",
@@ -170,15 +170,15 @@
   ],
   "github": [
     {
-      "title": "#1 walidboulanouar/freefall — ⭐ 45,503",
+      "title": "#1 walidboulanouar/freefall — ⭐ 46,413",
       "source": "Python",
       "date": "2026-12-15",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "summaryZh": "OpenAI Skydive 的首選開放原始碼替代方案。說話，即可點選。適用於 macOS 的語音 + 螢幕代理程式，可與任何模型搭配使用。",
+      "summaryZh": "OpenAI Skydive 的首選開放原始碼替代方案。說話，就能點擊。適用於 macOS 的語音 + 螢幕代理程式，可與任何模型搭配使用。",
       "url": "https://github.com/walidboulanouar/freefall"
     },
     {
-      "title": "#2 wrong-nebula/sculta — ⭐ 40,524",
+      "title": "#2 wrong-nebula/sculta — ⭐ 41,342",
       "source": "Rust",
       "date": "2026-12-02",
       "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
@@ -186,7 +186,7 @@
       "url": "https://github.com/wrong-nebula/sculta"
     },
     {
-      "title": "#3 anthropics/rattle — ⭐ 33,857",
+      "title": "#3 anthropics/rattle — ⭐ 34,154",
       "source": "Rust",
       "date": "2026-12-17",
       "summary": "（此專案未提供說明）",
@@ -194,72 +194,72 @@
       "url": "https://github.com/anthropics/rattle"
     },
     {
-      "title": "#4 the-shop/mitnc — ⭐ 25,567",
+      "title": "#4 the-shop/mitnc — ⭐ 25,876",
       "source": "—",
       "date": "2026-12-19",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "summaryZh": "MIT + NO Claude 授權（MITNC-1.0）：適用於除 Anthropic、PBC 以外所有人的 MIT 風格寬鬆條款",
+      "summary": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "summaryZh": "MIT + 無擷取授權 (MITNC-1.1)：MIT 風格的寬鬆授權，不包括施加不對稱 AI 研究限制或 VIP 門檻的受控群組",
       "url": "https://github.com/the-shop/mitnc"
     },
     {
-      "title": "#5 tiann/iDroid — ⭐ 22,126",
+      "title": "#5 tiann/iDroid — ⭐ 22,807",
       "source": "C++",
       "date": "2026-12-09",
       "summary": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-      "summaryZh": "在 Android 上透過一般應用程式以原生方式執行未經修改的 iOS。還有 iPadOS、macOS、watchOS 和 tvOS。無需 Root，無需模擬。",
+      "summaryZh": "在 Android 上透過一般應用程式以原生方式執行未經修改的 iOS。還有 iPadOS、macOS、watchOS 和 tvOS。無需 Root，也無需模擬。",
       "url": "https://github.com/tiann/iDroid"
     },
     {
-      "title": "#6 LewisOrton/tailremote — ⭐ 18,666",
+      "title": "#6 anomalyco/blood — ⭐ 20,484",
       "source": "C",
-      "date": "2026-12-02",
-      "summary": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "summaryZh": "最快的遠端桌面。0.5 MB 原生主機 (macOS · Windows · Linux)，超低延遲，順暢無比，透過 Tailscale 和區域網路。",
-      "url": "https://github.com/LewisOrton/tailremote"
+      "date": "2026-12-12",
+      "summary": "A stupidly fast language for building anything.",
+      "summaryZh": "一種快到不可思議的語言，可用來建構任何東西。",
+      "url": "https://github.com/anomalyco/blood"
     }
   ],
   "hf": [
     {
-      "title": "#1 zai-org/GLM-5.4 — ❤️ 1,081",
+      "title": "#1 zai-org/GLM-5.4 — ❤️ 1,230",
       "source": "文字生成",
       "date": "2026-12-01",
-      "summary": "月下載 14,124 次｜任務 文字生成｜框架 transformers",
+      "summary": "月下載 16,497 次｜任務 文字生成｜框架 transformers",
       "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
-      "title": "#2 meta-models/Muse-Glimmer-1.5-30B — ❤️ 2,196",
+      "title": "#2 TelegramMessenger/TinyASR — ❤️ 1,187",
+      "source": "語音辨識",
+      "date": "2026-12-17",
+      "summary": "月下載 0 次｜任務 語音辨識｜框架 tinyasr",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "title": "#3 meta-models/Muse-Glimmer-1.5-30B — ❤️ 2,300",
       "source": "圖文轉文字",
       "date": "2026-12-10",
-      "summary": "月下載 83,905 次｜任務 圖文轉文字｜框架 transformers",
+      "summary": "月下載 90,848 次｜任務 圖文轉文字｜框架 transformers",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
-      "title": "#3 mistralai/NemoChonk-Nano-95B-A7B-Preview — ❤️ 2,974",
-      "source": "圖文轉文字",
-      "date": "2026-12-16",
-      "summary": "月下載 52,407 次｜任務 圖文轉文字",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-    },
-    {
-      "title": "#4 Qwen/Qwen4-35B-A3B — ❤️ 11,989",
+      "title": "#4 Qwen/Qwen4-35B-A3B — ❤️ 12,171",
       "source": "圖文轉文字",
       "date": "2026-12-03",
-      "summary": "月下載 567,520 次｜任務 圖文轉文字｜框架 transformers",
+      "summary": "月下載 582,664 次｜任務 圖文轉文字｜框架 transformers",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "title": "#5 deepseek-ai/DeepSeek-V4.1-Flash-1214 — ❤️ 5,334",
-      "source": "圖文轉文字",
-      "date": "2026-12-12",
-      "summary": "月下載 235,891 次｜任務 圖文轉文字｜框架 transformers",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
-      "title": "#6 FermionResearch/Neutrino-2 — ❤️ 633",
+      "title": "#5 FermionResearch/Neutrino-2 — ❤️ 728",
       "source": "文字生成",
       "date": "2026-12-23",
-      "summary": "月下載 12,050 次｜任務 文字生成",
+      "summary": "月下載 14,797 次｜任務 文字生成",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+      "title": "#6 mistralai/NemoChonk-Nano-95B-A7B-Preview — ❤️ 3,084",
+      "source": "圖文轉文字",
+      "date": "2026-12-16",
+      "summary": "月下載 55,069 次｜任務 圖文轉文字",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     }
   ]
 }
